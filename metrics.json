@@ -1,0 +1,43 @@
+{
+  "metrics": {
+    "status": "SIMULATED_PROTOTYPE_NOT_VALIDATED",
+    "seed": 47,
+    "baseline_minutes": 3000,
+    "degradation_start_min": 3720,
+    "surge_at_min": 4420,
+    "first_watch_min": 3931,
+    "first_early_warning_min": 3970,
+    "first_critical_min": 4054,
+    "false_alert_minutes_before_degradation": 0,
+    "human_gate": "Operator approval required before load change, inspection work order, or shutdown. No autonomous control.",
+    "watch_lead_minutes": 489,
+    "early_warning_lead_minutes": 450,
+    "critical_lead_minutes": 366
+  },
+  "frozen_baseline": {
+    "discharge_temp_f": {
+      "mean": 109.97553954056775,
+      "sigma": 1.3916661311601866,
+      "warn_2sigma": 112.75887180288812,
+      "limit_3sigma": 114.15053793404832
+    },
+    "condenser_pressure_psi": {
+      "mean": 179.9873743618362,
+      "sigma": 1.830112223476311,
+      "warn_2sigma": 183.6475988087888,
+      "limit_3sigma": 185.47771103226515
+    },
+    "motor_current_pct_rla": {
+      "mean": 73.97116939514122,
+      "sigma": 2.1833701666073613,
+      "warn_2sigma": 78.33790972835594,
+      "limit_3sigma": 80.5212798949633
+    },
+    "vibration_mm_s": {
+      "mean": 2.5040386091521536,
+      "sigma": 0.24588335438543268,
+      "warn_2sigma": 2.995805317923019,
+      "limit_3sigma": 3.2416886723084515
+    }
+  }
+}
